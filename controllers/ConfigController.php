@@ -1,9 +1,9 @@
 <?php
 
-namespace humhub\modules\suggestedFollowing\controllers;
+namespace humhub\modules\suggestedfollowing\controllers;
 
 use humhub\modules\admin\components\Controller;
-use humhub\modules\suggestedFollowing\models\ModuleSettings;
+use humhub\modules\suggestedfollowing\models\ModuleSettings;
 use Yii;
 
 /**
@@ -19,7 +19,7 @@ class ConfigController extends Controller
 
         if ($model->load(Yii::$app->request->post()) && $model->save()) {
             $this->view->saved();
-            return $this->redirect(['/suggestedFollowing/config/index']);
+            return $this->redirect(['/suggestedfollowing/config/index']);
         }
 
         return $this->render('index', [

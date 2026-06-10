@@ -1,16 +1,16 @@
 <?php
 
-namespace humhub\modules\suggestedFollowing\widgets;
+namespace humhub\modules\suggestedfollowing\widgets;
 
 use humhub\components\Widget;
-use humhub\modules\suggestedFollowing\Module;
-use humhub\modules\suggestedFollowing\services\SuggestedFollowingService;
+use humhub\modules\suggestedfollowing\Module;
+use humhub\modules\suggestedfollowing\services\SuggestedFollowingService;
 use Yii;
 
 /**
  * Dashboard sidebar widget displaying top suggested accounts to follow.
  *
- * @package humhub\modules\suggestedFollowing\widgets
+ * @package humhub\modules\suggestedfollowing\widgets
  */
 class SuggestedFollowingDashboardWidget extends Widget
 {
@@ -21,7 +21,7 @@ class SuggestedFollowingDashboardWidget extends Widget
         }
 
         /** @var Module $module */
-        $module = Yii::$app->getModule('suggestedFollowing');
+        $module = Yii::$app->getModule('suggestedfollowing');
 
         $limit = (int) $module->settings->get(
             'maxWidgetSuggestions',

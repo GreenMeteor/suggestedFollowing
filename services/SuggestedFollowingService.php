@@ -1,6 +1,6 @@
 <?php
 
-namespace humhub\modules\suggestedFollowing\services;
+namespace humhub\modules\suggestedfollowing\services;
 
 use humhub\modules\user\models\Follow;
 use humhub\modules\user\models\User;
@@ -14,7 +14,7 @@ use humhub\modules\user\models\User;
  *  3. Exclude the current user and anyone already followed.
  *  4. Rank by overlap count descending — i.e. how many people you follow also follow this candidate.
  *
- * @package humhub\modules\suggestedFollowing\services
+ * @package humhub\modules\suggestedfollowing\services
  */
 class SuggestedFollowingService
 {

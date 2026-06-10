@@ -13,7 +13,7 @@ use humhub\modules\user\widgets\UserFollowButton;
 <div class="panel panel-default suggested-following-widget">
 
     <div class="panel-heading">
-        <?= Yii::t('SuggestedFollowingModule.base', '<strong>Suggested</strong> to Follow') ?>
+        <?= Yii::t('SuggestedfollowingModule.base', '<strong>Suggested</strong> to Follow') ?>
     </div>
 
     <div class="panel-body">
@@ -46,7 +46,7 @@ use humhub\modules\user\widgets\UserFollowButton;
 
                     <div class="small text-body-secondary">
                         <?= Yii::t(
-                            'SuggestedFollowingModule.base',
+                            'SuggestedfollowingModule.base',
                             'Followed by {n, plural, =1{1 person} other{# people}} you follow',
                             ['n' => $result->overlapCount]
                         ) ?>

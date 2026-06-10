@@ -1,6 +1,6 @@
 <?php
 
-use humhub\modules\suggestedFollowing\models\ModuleSettings;
+use humhub\modules\suggestedfollowing\models\ModuleSettings;
 use humhub\widgets\form\ActiveForm;
 use humhub\widgets\bootstrap\Button;
 
@@ -13,7 +13,7 @@ use humhub\widgets\bootstrap\Button;
 <div class="panel panel-default">
 
     <div class="panel-heading">
-        <?= Yii::t('SuggestedFollowingModule.base', 'Suggested Following - Settings') ?>
+        <?= Yii::t('SuggestedfollowingModule.base', '<strong>Suggested Following</strong> - Settings') ?>
     </div>
 
     <div class="panel-body">

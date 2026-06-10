@@ -1,6 +1,6 @@
 <?php
 
-namespace humhub\modules\suggestedFollowing;
+namespace humhub\modules\suggestedfollowing;
 
 use humhub\components\Module as BaseModule;
 use yii\helpers\Url;
@@ -10,7 +10,7 @@ use yii\helpers\Url;
  *
  * Suggests users to follow based on who you are already following.
  *
- * @package humhub\modules\suggestedFollowing
+ * @package humhub\modules\suggestedfollowing
  */
 class Module extends BaseModule
 {
@@ -31,6 +31,6 @@ class Module extends BaseModule
      */
     public function getConfigUrl(): string
     {
-        return Url::to(['/suggestedFollowing/config/index']);
+        return Url::to(['/suggestedfollowing/config/index']);
     }
 }

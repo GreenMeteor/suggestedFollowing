@@ -1,6 +1,6 @@
 <?php
 
-namespace humhub\modules\suggestedFollowing\models;
+namespace humhub\modules\suggestedfollowing\models;
 
 use humhub\modules\suggestedFollowing\Module;
 use Yii;
@@ -9,7 +9,7 @@ use yii\base\Model;
 /**
  * Settings form model for the Suggested Following module.
  *
- * @package humhub\modules\suggestedFollowing\models
+ * @package humhub\modules\suggestedfollowing\models
  */
 class ModuleSettings extends Model
 {
@@ -20,7 +20,7 @@ class ModuleSettings extends Model
         parent::init();
 
         /** @var Module $module */
-        $module = Yii::$app->getModule('suggestedFollowing');
+        $module = Yii::$app->getModule('suggestedfollowing');
 
         $this->maxWidgetSuggestions = (int) $module->settings->get('maxWidgetSuggestions', $module->maxWidgetSuggestions);
     }
@@ -29,14 +29,14 @@ class ModuleSettings extends Model
     {
         return [
             [['maxWidgetSuggestions'], 'required'],
-            [['maxWidgetSuggestions'], 'integer', 'min' => 1, 'max' => 50],
+            [['maxWidgetSuggestions'], 'integer', 'min' => 1],
         ];
     }
 
     public function attributeLabels(): array
     {
         return [
-            'maxWidgetSuggestions' => Yii::t('SuggestedFollowingModule.base', 'Max suggestions in dashboard widget'),
+            'maxWidgetSuggestions' => Yii::t('SuggestedfollowingModule.base', 'Max suggestions in dashboard widget'),
         ];
     }
 
@@ -47,7 +47,7 @@ class ModuleSettings extends Model
         }
 
         /** @var Module $module */
-        $module = Yii::$app->getModule('suggestedFollowing');
+        $module = Yii::$app->getModule('suggestedfollowing');
 
         $module->settings->set('maxWidgetSuggestions', $this->maxWidgetSuggestions);
 

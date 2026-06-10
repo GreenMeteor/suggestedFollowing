@@ -1,13 +1,13 @@
 <?php
 
-namespace humhub\modules\suggestedFollowing\services;
+namespace humhub\modules\suggestedfollowing\services;
 
 use humhub\modules\user\models\User;
 
 /**
  * Value object pairing a user with their follow overlap count.
  *
- * @package humhub\modules\suggestedFollowing\services
+ * @package humhub\modules\suggestedfollowing\services
  */
 class SuggestedFollowResult
 {

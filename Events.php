@@ -1,15 +1,14 @@
 <?php
 
-namespace humhub\modules\suggestedFollowing;
+namespace humhub\modules\suggestedfollowing;
 
 use humhub\modules\dashboard\widgets\Sidebar;
-use humhub\modules\suggestedFollowing\widgets\SuggestedFollowingDashboardWidget;
 use yii\base\Event;
 
 /**
  * Event handlers for the Suggested Following module.
  *
- * @package humhub\modules\suggestedFollowing
+ * @package humhub\modules\suggestedfollowing
  */
 class Events
 {
@@ -22,6 +21,6 @@ class Events
             return;
         }
 
-        $sidebar->addWidget(SuggestedFollowingDashboardWidget::class, [], ['sortOrder' => 310]);
+        $sidebar->addWidget(widgets\SuggestedFollowingDashboardWidget::class, [], ['sortOrder' => 310]);
     }
 }

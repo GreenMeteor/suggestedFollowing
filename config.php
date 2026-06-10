@@ -1,13 +1,13 @@
 <?php
 
 use humhub\modules\dashboard\widgets\Sidebar;
-use humhub\modules\suggestedFollowing\Events;
-use humhub\modules\suggestedFollowing\Module;
+use humhub\modules\suggestedfollowing\Events;
+use humhub\modules\suggestedfollowing\Module;
 
 return [
-    'id' => 'suggestedFollowing',
+    'id' => 'suggestedfollowing',
     'class' => Module::class,
-    'namespace' => 'humhub\modules\suggestedFollowing',
+    'namespace' => 'humhub\modules\suggestedfollowing',
     'events' => [
         [
             'class' => Sidebar::class,
