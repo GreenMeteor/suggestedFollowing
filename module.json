@@ -1,0 +1,11 @@
+{
+    "id": "suggestedFollowing",
+    "name": "Suggested Following",
+    "description": "Suggests users to follow based on people you are already following.",
+    "keywords": ["follow", "suggestions", "social", "discovery"],
+    "version": "1.0.0",
+    "screenshots": ["resources/Screenshot.png"],
+    "humhub": {
+        "minVersion": "1.18"
+    }
+}
